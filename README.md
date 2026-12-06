@@ -24,16 +24,10 @@ pip install citeproc-py
 
 ## الكلمات اللي بتضيفها
 
-**316 عنصراً عربياً** (الدوال: 253، الثوابت: 63).
+**309 عنصراً عربياً** (الدوال: 246، الثوابت: 63).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
-| `سيتيبروك_ديسامبيج_امبيج_إعداد` | `citeproc.disambig.AmbigConfig` | دالة |
-| `سيتيبروك_ديسامبيج_جلب_امبيجواوس_سيت` | `citeproc.disambig.get_ambiguous_cite` | دالة |
-| `سيتيبروك_ديسامبيج_ديسامبيجواتيون` | `citeproc.disambig.Disambiguation` | دالة |
-| `سيتيبروك_ديسامبيج_ديسامبيجواتيون_شغّل` | `citeproc.disambig.Disambiguation.run` | دالة |
-| `سيتيبروك_ديسامبيج_فهرس_إلى_سوفيكس` | `citeproc.disambig.index_to_suffix` | دالة |
-| `سيتيبروك_ديسامبيج_كلون_امبيج_إعداد` | `citeproc.disambig.clone_ambig_config` | دالة |
 | `سيتيبروك_ساورك_اسم` | `citeproc.source.Name` | دالة |
 | `سيتيبروك_ساورك_اسم_أجزاء` | `citeproc.source.Name.parts` | دالة |
 | `سيتيبروك_ساورك_بيبتيكس_بيبارس_بيب_تي_X_بارسير` | `citeproc.source.bibtex.bibparse.BibTeXParser` | دالة |
@@ -178,7 +172,6 @@ pip install citeproc-py
 | `سيتيبروك_موديل_ستريبيد_بيريودس_ستريب_بيريودس` | `citeproc.model.StrippedPeriods.strip_periods` | دالة |
 | `سيتيبروك_موديل_ستيل` | `citeproc.model.Style` | دالة |
 | `سيتيبروك_موديل_ستيل_ضبط_لغة_قائمة` | `citeproc.model.Style.set_locale_list` | دالة |
-| `سيتيبروك_موديل_ستيل_يملك_يكسبليسيت_سنة_سوفيكس_يليمينت` | `citeproc.model.Style.has_explicit_year_suffix_element` | دالة |
 | `سيتيبروك_موديل_سوبستيتوت` | `citeproc.model.Substitute` | دالة |
 | `سيتيبروك_موديل_سوبستيتوت_أضف_إلى_ريبريسيد_قائمة` | `citeproc.model.Substitute.add_to_repressed_list` | دالة |
 | `سيتيبروك_موديل_سوبستيتوت_ريندير` | `citeproc.model.Substitute.render` | دالة |
