@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة citeproc_py لـ APL.
 
-مكتبة citeproc للغة APL.
+مكتبة citeproc_py — مكتبة citeproc للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية citeproc، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -9,12 +9,6 @@ Python كامل. كل عنصر يشير إلى كائن Python حقيقي في �
 import re
 
 CITEPROC_PY_FUNCS = {
-    "سيتيبروك_ديسامبيج_امبيج_إعداد": "citeproc.disambig.AmbigConfig",
-    "سيتيبروك_ديسامبيج_جلب_امبيجواوس_سيت": "citeproc.disambig.get_ambiguous_cite",
-    "سيتيبروك_ديسامبيج_ديسامبيجواتيون": "citeproc.disambig.Disambiguation",
-    "سيتيبروك_ديسامبيج_ديسامبيجواتيون_شغّل": "citeproc.disambig.Disambiguation.run",
-    "سيتيبروك_ديسامبيج_فهرس_إلى_سوفيكس": "citeproc.disambig.index_to_suffix",
-    "سيتيبروك_ديسامبيج_كلون_امبيج_إعداد": "citeproc.disambig.clone_ambig_config",
     "سيتيبروك_ساورك_اسم": "citeproc.source.Name",
     "سيتيبروك_ساورك_اسم_أجزاء": "citeproc.source.Name.parts",
     "سيتيبروك_ساورك_بيبتيكس_بيبارس_بيب_تي_X_بارسير": "citeproc.source.bibtex.bibparse.BibTeXParser",
@@ -159,7 +153,6 @@ CITEPROC_PY_FUNCS = {
     "سيتيبروك_موديل_ستريبيد_بيريودس_ستريب_بيريودس": "citeproc.model.StrippedPeriods.strip_periods",
     "سيتيبروك_موديل_ستيل": "citeproc.model.Style",
     "سيتيبروك_موديل_ستيل_ضبط_لغة_قائمة": "citeproc.model.Style.set_locale_list",
-    "سيتيبروك_موديل_ستيل_يملك_يكسبليسيت_سنة_سوفيكس_يليمينت": "citeproc.model.Style.has_explicit_year_suffix_element",
     "سيتيبروك_موديل_سوبستيتوت": "citeproc.model.Substitute",
     "سيتيبروك_موديل_سوبستيتوت_أضف_إلى_ريبريسيد_قائمة": "citeproc.model.Substitute.add_to_repressed_list",
     "سيتيبروك_موديل_سوبستيتوت_ريندير": "citeproc.model.Substitute.render",
@@ -330,12 +323,12 @@ CITEPROC_PY_CONSTS = {
     "سيتيبروك_لوكاليس_PATH": "citeproc.LOCALES_PATH",
 }
 
-IMPORT_MODULES = ['citeproc', 'citeproc.disambig', 'citeproc.formatter.html', 'citeproc.formatter.plain', 'citeproc.formatter.rst', 'citeproc.frontend', 'citeproc.model', 'citeproc.source', 'citeproc.source.bibtex.bibparse', 'citeproc.source.bibtex.bibtex', 'citeproc.source.bibtex.latex', 'citeproc.source.bibtex.latex.macro', 'citeproc.source.json', 'citeproc.string', 'citeproc.types']
+IMPORT_MODULES = ['citeproc', 'citeproc.formatter.html', 'citeproc.formatter.plain', 'citeproc.formatter.rst', 'citeproc.frontend', 'citeproc.model', 'citeproc.source', 'citeproc.source.bibtex.bibparse', 'citeproc.source.bibtex.bibtex', 'citeproc.source.bibtex.latex', 'citeproc.source.bibtex.latex.macro', 'citeproc.source.json', 'citeproc.string', 'citeproc.types']
 IMPORT_CHECK = r"(?<![\w.])(?:citeproc)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 CITEPROC_PY_HELP = [
-    "# citeproc_py - مكتبة citeproc للغة APL",
+    "# citeproc_py - مكتبة citeproc_py — مكتبة citeproc للغة APL للغة APL",
 ]
 
 _CITEPROC_PY_TOKEN = re.compile(
