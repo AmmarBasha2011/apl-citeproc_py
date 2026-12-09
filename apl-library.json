@@ -1,20 +1,20 @@
 {
-  "name": "citeproc_py",
-  "package": "citeproc-py",
-  "version": "1.0.0",
-  "title": "مكتبة citeproc_py — مكتبة citeproc للغة APL للغة APL",
-  "description": "مكتبة citeproc للغة APL. كلمات عربية للغة APL تلف حزمة citeproc.",
-  "entry": "citeproc_py_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "citeproc-py"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "citeproc_py"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-citeproc_py"
+ "name": "citeproc_py",
+ "package": "citeproc-py",
+ "version": "1.0.0",
+ "title": "مكتبة citeproc_py للغة APL",
+ "description": "مكتبة citeproc للغة APL. كلمات عربية للغة APL تلف حزمة citeproc.",
+ "entry": "citeproc_py_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "citeproc-py"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "citeproc_py"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-citeproc_py"
 }
